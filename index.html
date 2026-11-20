@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proof — CraftedWorkflows</title>
+<meta name="description" content="The receipts behind CraftedWorkflows: a verified case study, a live product sales record, and an engaged email audience. Every number on this page is traceable.">
+<meta property="og:title" content="Proof — CraftedWorkflows">
+<meta property="og:description" content="Verified case study + receipts. Every number traceable. Systems that run — receipts included.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "CraftedWorkflows",
+  "url": "https://sketcher98.github.io/craftedworkflows-proof/",
+  "description": "We install systems that run an agency's sales, onboarding and operations without constant founder supervision.",
+  "sameAs": [
+    "https://twitter.com/preciousnwosu_",
+    "https://www.linkedin.com/in/preciousnwosudesigns",
+    "https://www.instagram.com/craftedworkflows_",
+    "https://officialnotionnaija.gumroad.com/"
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#0a0a0a; --elev:#111827; --line:#1f2937;
+    --t1:#fafaf9; --t2:#d4d4d8; --t3:#a1a1aa;
+    --acc:#f97316; --acc-hover:#ea580c; --acc-muted:rgba(249,115,22,.15);
+    --good:#22c55e; --warn:#f59e0b;
+    --space-4:1rem; --space-5:1.5rem; --space-6:2rem; --space-8:3rem; --space-10:4rem;
+    --ease:cubic-bezier(.16,1,.3,1);
+    --shadow-lg:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--t2);font-family:"DM Sans",system-ui,-apple-system,sans-serif;font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  a{color:var(--t1);text-decoration:none}
+
+  /* Header */
+  header{padding:64px 0 40px}
+  .pill{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);border:1px solid var(--line);padding:7px 16px;border-radius:999px;margin-bottom:24px}
+  .pill .dot{width:7px;height:7px;border-radius:50%;background:var(--acc)}
+  h1{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.03em;color:var(--t1);max-width:720px;text-wrap:balance}
+  h1 em{font-style:normal;color:var(--acc)}
+  .sub{margin-top:20px;max-width:640px;font-size:clamp(15.5px,2vw,18px);color:var(--t3)}
+
+  /* Section plumbing */
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:clamp(24px,3.2vw,32px);letter-spacing:-.02em;color:var(--t1);margin-bottom:8px;text-wrap:balance}
+  .lead{color:var(--t3);max-width:640px;margin-bottom:32px;font-size:15.5px}
+  .kicker{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--t3);margin-bottom:12px}
+
+  /* Cards */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:var(--elev);border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--acc-muted)}
+  .card .num{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:36px;letter-spacing:-.02em;color:var(--t1);line-height:1.1}
+  .card .num small{font-size:16px;font-weight:500;color:var(--t3)}
+  .card .lbl{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--t3);margin:8px 0 4px}
+  .card p{font-size:14.5px;color:var(--t3)}
+  .card .num.acc{color:var(--acc)}
+
+  /* Before/after table */
+  .ba{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+  .ba th{font-family:"Space Grotesk",sans-serif;font-weight:600;text-align:left;color:var(--t1);padding:12px 16px;border-bottom:1px solid var(--line);font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+  .ba td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+  .ba tr:last-child td{border-bottom:none}
+  .ba .metric{color:var(--t3);width:38%}
+  .ba .before{color:var(--t3)}
+  .ba .after{color:var(--t1);font-weight:600}
+  .ba .after .up{color:var(--good);font-weight:700}
+
+  /* Quote */
+  blockquote{border-left:3px solid var(--acc);margin:32px 0 0;padding:4px 0 4px 24px;color:var(--t2);font-size:17px;line-height:1.7;max-width:700px}
+  blockquote footer{color:var(--t3);font-size:14px;margin-top:10px}
+  blockquote footer b{color:var(--t1);font-weight:600}
+
+  /* Honesty strip */
+  .honesty{background:var(--elev);border:1px solid var(--line);border-left:3px solid var(--warn);border-radius:12px;padding:24px;margin-top:32px}
+  .honesty h3{font-family:"Space Grotesk",sans-serif;font-weight:600;color:var(--t1);font-size:16px;margin-bottom:8px}
+  .honesty p{font-size:14.5px;color:var(--t3);max-width:680px}
+
+  /* Source marks */
+  .src{display:inline-block;margin-top:12px;font-size:12.5px;color:var(--t3);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+  .src b{color:var(--t2);font-weight:500}
+
+  /* Offers */
+  .offer-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+  .offer{background:var(--elev);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column}
+  .offer.pop{border-color:var(--acc-muted);background:linear-gradient(180deg,rgba(249,115,22,.07),transparent 55%)}
+  .offer h3{font-family:"Space Grotesk",sans-serif;font-weight:600;color:var(--t1);font-size:18px}
+  .offer .for{color:var(--t3);font-size:13.5px;margin:4px 0 16px}
+  .offer .price{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:30px;color:var(--t1);letter-spacing:-.02em}
+  .offer .price small{font-size:13px;color:var(--t3);font-weight:500}
+  .offer .outcome{margin-top:14px;font-size:14.5px;color:var(--t2)}
+  .offer .badge{display:inline-block;background:var(--acc-muted);color:var(--acc);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:4px 12px;margin-bottom:12px;align-self:flex-start}
+
+  /* CTA */
+  .cta-row{margin-top:40px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .btn{display:inline-block;padding:15px 30px;border-radius:12px;font-weight:700;font-size:15px;transition:transform .15s var(--ease),background .2s}
+  .btn-primary{background:var(--acc);color:#0a0a0a}
+  .btn-primary:hover{background:var(--acc-hover);transform:translateY(-2px)}
+  .btn-ghost{border:1px solid var(--line);color:var(--t1)}
+  .btn-ghost:hover{border-color:var(--t3);transform:translateY(-2px)}
+  .cta-note{font-size:13px;color:var(--t3);max-width:360px}
+
+  footer{padding:48px 0 72px;border-top:1px solid var(--line);text-align:center;color:var(--t3);font-size:13.5px}
+  footer .links{margin-bottom:12px}
+  footer .links a{color:var(--t2);margin:0 10px}
+  footer .links a:hover{color:var(--t1)}
+  footer .fine{max-width:600px;margin:0 auto;font-size:12.5px;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <span class="pill"><span class="dot"></span>Proof &middot; Verified 2026-11-20</span>
+  <h1>Systems that run.<br><em>Receipts included.</em></h1>
+  <p class="sub">CraftedWorkflows installs the operational backbone for agencies and service businesses. This page is the evidence behind that claim — every number traceable to a public source or a live account audit.</p>
+</header>
+
+<section>
+  <div class="kicker">Case study</div>
+  <h2>An agency doubled its client base on a lead system that never forgets</h2>
+  <p class="lead">The strongest proof we have is a live one: Vivid Digital, a marketing agency losing leads to manual follow-up.</p>
+
+  <div class="card" style="padding:28px">
+    <table class="ba">
+      <thead><tr><th>Metric</th><th>Before</th><th>After</th></tr></thead>
+      <tbody>
+        <tr><td class="metric">Client base</td><td class="before">12 retainer clients</td><td class="after">24 retainer clients — <span class="up">2X in 6 months</span></td></tr>
+        <tr><td class="metric">Lead conversion</td><td class="before">42%</td><td class="after">89% <span class="up">(client-reported, qualified pipeline)</span></td></tr>
+        <tr><td class="metric">High-intent leads lost</td><td class="before">~37%</td><td class="after">0</td></tr>
+        <tr><td class="metric">Revenue leak stopped</td><td class="before">~$220k/year to unprioritized leads</td><td class="after">Stopped</td></tr>
+        <tr><td class="metric">Lead qualification speed</td><td class="before">Manual</td><td class="after">80% faster</td></tr>
+        <tr><td class="metric">Projected revenue impact</td><td class="before">—</td><td class="after">+$550k/year (projected)</td></tr>
+      </tbody>
+    </table>
+    <span class="src">Source: <b>craftedworkflows.com — "Our Recent Work" §7</b> &middot; Case file: Vivid Digital</span>
+  </div>
+
+  <blockquote>
+    "We were the classic agency — great at delivering results, terrible at managing our own backend. CraftedWorkflows turned that around. Now our pipeline is always full, and we know exactly who to reach out to and when. This newfound clarity and efficiency have allowed us to double our client base in 6 months."
+    <footer>— <b>Ethan, Founder, Vivid Digital</b></footer>
+  </blockquote>
+</section>
+
+<section>
+  <div class="kicker">The record</div>
+  <h2>What the business itself can show</h2>
+  <p class="lead">The founder operates a real product store and a real email audience. These are the live numbers.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="num">140+</div>
+      <div class="lbl">Automation projects delivered</div>
+      <p>Across agencies, consultancies and service businesses — Notion, Make, AI automation, CRM, workflow architecture.</p>
+      <span class="src">Source: <b>craftedworkflows.com — "Why CraftedWorkflows Exists"</b></span>
+    </div>
+    <div class="card">
+      <div class="num acc">$841.46</div>
+      <div class="lbl">Lifetime revenue on the store</div>
+      <p>2,005 all-time sales on Gumroad, the large majority free resource downloads. The store has paid products and a real buying history.</p>
+      <span class="src">Source: <b>Gumroad dashboard — live audit 2026-11-20</b></span>
+    </div>
+    <div class="card">
+      <div class="num">2,700+</div>
+      <div class="lbl">Subscriber email list</div>
+      <p>Opted-in buyers and subscribers. Past broadcast blasts reached 2,719–2,998 recipients with a 27–51% open rate.</p>
+      <span class="src">Source: <b>Gumroad audience — verified 2026-11-20</b></span>
+    </div>
+  </div>
+
+  <div class="honesty">
+    <h3>What we deliberately do not claim</h3>
+    <p>We never guarantee revenue or close-rate outcomes. The Vivid Digital conversion figure is a client-reported result of a qualified-pipeline system. The product store's revenue is modest and mostly from free downloads — we show it because it is real, not because it is huge. If a number can't be traced, it doesn't appear on this page.</p>
+  </div>
+</section>
+
+<section>
+  <div class="kicker">The offers</div>
+  <h2>Where you can plug in</h2>
+  <p class="lead">Three packages, one entry point: a diagnostic audit that maps your operational bottlenecks first.</p>
+
+  <div class="offer-row">
+    <div class="offer">
+      <h3>System Jumpstart</h3>
+      <div class="for">For founders buried in repetitive admin</div>
+      <div class="price">$1,497 <small>one-time</small></div>
+      <p class="outcome">Immediate reduction in operational drag: lead management, social scheduling, project tracking.</p>
+    </div>
+    <div class="offer pop">
+      <span class="badge">Most popular</span>
+      <h3>Install Self-Running Revenue</h3>
+      <div class="for">For growing agencies &amp; small teams</div>
+      <div class="price">$3,497 <small>one-time</small></div>
+      <p class="outcome">Leads nurtured, qualified and booked without constant oversight.</p>
+    </div>
+    <div class="offer">
+      <h3>Remove Founder from Daily Operations</h3>
+      <div class="for">For operators scaling toward $100k+/month</div>
+      <div class="price">$4,997 <small>/month (3-month minimum)</small></div>
+      <p class="outcome">The business runs on systems — not supervision.</p>
+    </div>
+  </div>
+
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://tally.so/r/mD5E55">Diagnose my operational bottlenecks</a>
+    <span class="cta-note">30-minute founder-led audit. No pitch, no obligation. Most founders surface 3–7 hidden bottlenecks.</span>
+  </div>
+</section>
+
+<footer>
+  <div class="links">
+    <a href="https://officialnotionnaija.gumroad.com/">Store</a>
+    <a href="https://twitter.com/preciousnwosu_">X</a>
+    <a href="https://www.linkedin.com/in/preciousnwosudesigns">LinkedIn</a>
+    <a href="mailto:craftedworkflows@gmail.com">Email</a>
+  </div>
+  <p>Precious Nwosu &middot; Founder, CraftedWorkflows</p>
+  <p class="fine">This page is a verification asset. Every figure above carries its source. Nothing on this page constitutes a revenue guarantee. Payments handled by Gumroad.</p>
+</footer>
+
+</div>
+</body>
+</html>

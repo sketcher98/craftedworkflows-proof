@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  :root{--bg:#0a0a0a;--elev:#111827;--line:#1f2937;--t1:#fafaf9;--t2:#d4d4d8;--t3:#a1a1aa;--acc:#f97316;--good:#22c55e}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);font-family:"DM Sans",system-ui,sans-serif;color:var(--t2);display:flex;align-items:center;justify-content:center;height:100vh}
+  .rec{width:1120px;background:var(--elev);border:1px solid var(--line);border-radius:24px;padding:48px 52px}
+  .top{display:flex;justify-content:space-between;align-items:center;padding-bottom:32px;border-bottom:1px solid var(--line)}
+  .brand{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:22px;color:var(--t1);letter-spacing:-.01em}
+  .brand span{color:var(--acc)}
+  .verified{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--t3);border:1px solid var(--line);border-radius:999px;padding:8px 16px}
+  .grid{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:0;margin-top:32px}
+  .cell{padding:0 36px;border-right:1px solid var(--line)}
+  .cell:first-child{padding-left:0}
+  .cell:last-child{border-right:none}
+  .lbl{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--t3);margin-bottom:10px}
+  .num{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:54px;letter-spacing:-.03em;color:var(--t1);line-height:1}
+  .num.acc{color:var(--acc)}
+  .num small{font-size:24px;font-weight:500;color:var(--t3)}
+  .sub{margin-top:12px;font-size:15px;color:var(--t3);line-height:1.5}
+  .foot{display:flex;justify-content:space-between;align-items:center;margin-top:36px;padding-top:24px;border-top:1px solid var(--line);font-size:13.5px;color:var(--t3)}
+  .foot b{color:var(--t2);font-weight:500}
+</style>
+</head>
+<body>
+<div class="rec">
+  <div class="top">
+    <div class="brand">Crafted<span>Workflows</span></div>
+    <div class="verified">Verified · live audit 2026-11-20</div>
+  </div>
+  <div class="grid">
+    <div class="cell">
+      <div class="lbl">Lifetime revenue</div>
+      <div class="num acc">$841.46</div>
+      <div class="sub">All-time gross revenue on Gumroad</div>
+    </div>
+    <div class="cell">
+      <div class="lbl">All-time sales</div>
+      <div class="num">2,005</div>
+      <div class="sub">Overwhelmingly free resource downloads</div>
+    </div>
+    <div class="cell">
+      <div class="lbl">Audience</div>
+      <div class="num">2,700+ <small>subscribers</small></div>
+      <div class="sub">Opted-in buyers and subscribers on the store's email list</div>
+    </div>
+  </div>
+  <div class="foot">
+    <span>Source: <b>Gumroad dashboard</b> · store: officialnotionnaija.gumroad.com</span>
+    <span>craftedworkflows.com</span>
+  </div>
+</div>
+</body>
+</html>

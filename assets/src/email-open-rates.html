@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  :root{--bg:#0a0a0a;--elev:#111827;--line:#1f2937;--t1:#fafaf9;--t2:#d4d4d8;--t3:#a1a1aa;--acc:#f97316;--good:#22c55e}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);font-family:"DM Sans",system-ui,sans-serif;color:var(--t2);display:flex;align-items:center;justify-content:center;height:100vh}
+  .card{width:960px;background:var(--elev);border:1px solid var(--line);border-radius:24px;padding:52px}
+  .top{display:flex;justify-content:space-between;align-items:center;padding-bottom:32px;border-bottom:1px solid var(--line)}
+  .brand{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:22px;color:var(--t1)}
+  .brand span{color:var(--acc)}
+  .tag{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--t3);border:1px solid var(--line);border-radius:999px;padding:8px 16px}
+  .big{margin-top:40px;text-align:center}
+  .big .num{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:96px;letter-spacing:-.04em;color:var(--t1);line-height:1}
+  .big .num span{color:var(--acc)}
+  .big .lbl{margin-top:14px;font-size:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--t3)}
+  .band{margin-top:44px;display:flex;justify-content:space-between;align-items:stretch;gap:16px}
+  .b{flex:1;border:1px solid var(--line);border-radius:16px;padding:22px;text-align:center}
+  .b .n{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:34px;color:var(--t1);letter-spacing:-.02em}
+  .b .n.small{font-size:26px}
+  .b .l{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--t3);margin-top:8px}
+  .foot{display:flex;justify-content:space-between;margin-top:36px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--t3)}
+  .foot b{color:var(--t2);font-weight:500}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="top">
+    <div class="brand">Crafted<span>Workflows</span></div>
+    <div class="tag">Email audience · verified</div>
+  </div>
+  <div class="big">
+    <div class="num">27–51%</div>
+    <div class="lbl">Open rate across past broadcast blasts</div>
+  </div>
+  <div class="band">
+    <div class="b"><div class="n small">2,719–2,998</div><div class="l">Recipients per blast</div></div>
+    <div class="b"><div class="n">2,700+</div><div class="l">Opted-in subscribers</div></div>
+    <div class="b"><div class="n small">Feb 2026</div><div class="l">Last full blast cycle</div></div>
+  </div>
+  <div class="foot">
+    <span>Source: <b>Gumroad audience + email stats</b> · verified 2026-11-20</span>
+    <span>Opens ≠ revenue — proof assets now exist to close that gap</span>
+  </div>
+</div>
+</body>
+</html>

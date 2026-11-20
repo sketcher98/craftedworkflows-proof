@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  :root{--bg:#0a0a0a;--elev:#111827;--line:#1f2937;--t1:#fafaf9;--t2:#d4d4d8;--t3:#a1a1aa;--acc:#f97316;--good:#22c55e}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);font-family:"DM Sans",system-ui,sans-serif;color:var(--t2);display:flex;align-items:center;justify-content:center;height:100vh}
+  .card{width:1080px;background:var(--elev);border:1px solid var(--line);border-radius:24px;padding:48px 52px}
+  .top{display:flex;justify-content:space-between;align-items:center;padding-bottom:28px;border-bottom:1px solid var(--line)}
+  .brand{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:20px;color:var(--t1)}
+  .brand span{color:var(--acc)}
+  .tag{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--t3);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+  .title{margin-top:28px;font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:26px;color:var(--t1);line-height:1.25;letter-spacing:-.015em}
+  .title b{color:var(--acc)}
+  .rows{margin-top:24px}
+  .row{display:flex;justify-content:space-between;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+  .row:last-child{border-bottom:none}
+  .m{font-size:15px;color:var(--t3)}
+  .v{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:26px;color:var(--t1);letter-spacing:-.02em}
+  .v .from{font-size:15px;font-weight:400;color:var(--t3);margin-right:6px}
+  .v.good{color:var(--good)}
+  .v.acc{color:var(--acc)}
+  .foot{display:flex;justify-content:space-between;margin-top:24px;font-size:13px;color:var(--t3)}
+  .foot b{color:var(--t2);font-weight:500}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="top">
+    <div class="brand">Crafted<span>Workflows</span></div>
+    <div class="tag">Case study · verified</div>
+  </div>
+  <div class="title">Vivid Digital — <b>2X client base</b> on a lead system that never forgets</div>
+  <div class="rows">
+    <div class="row"><span class="m">Client base</span><span class="v"><span class="from">12 →</span>24 retainer clients</span></div>
+    <div class="row"><span class="m">Lead conversion</span><span class="v good"><span class="from">42% →</span>89%</span></div>
+    <div class="row"><span class="m">High-intent leads lost</span><span class="v"><span class="from">~37% →</span>0</span></div>
+    <div class="row"><span class="m">Revenue leak</span><span class="v"><span class="from">~$220k/yr →</span>stopped</span></div>
+    <div class="row"><span class="m">Lead qualification speed</span><span class="v acc">80% faster</span></div>
+  </div>
+  <div class="foot">
+    <span>Source: <b>craftedworkflows.com</b> — "Our Recent Work" §7</span>
+    <span>Client-reported outcomes · no revenue guarantee</span>
+  </div>
+</div>
+</body>
+</html>
