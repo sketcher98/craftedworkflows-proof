@@ -165,6 +165,23 @@
   @keyframes drift{to{transform:translate(70px,50px) scale(1.18)}}
   @keyframes sheen{to{background-position:200% center}}
 
+  html.js-anim h1 .word{display:inline-block;opacity:0;transform:translateY(22px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+  html.js-anim h1.go .word{opacity:1;transform:none}
+
+  .kicker{position:relative}
+  .kicker::after{content:"";position:absolute;left:0;bottom:-7px;height:2px;width:44px;background:linear-gradient(90deg,var(--acc),transparent);transform:scaleX(0);transform-origin:0 50%;transition:transform .6s var(--ease) .12s}
+  html.js-anim .kicker.in::after{transform:scaleX(1)}
+
+  .marquee-sec{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;overflow:hidden;position:relative}
+  .marquee-sec::before,.marquee-sec::after{content:"";position:absolute;top:0;bottom:0;width:90px;z-index:2;pointer-events:none}
+  .marquee-sec::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
+  .marquee-sec::after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
+  .mq-track{display:flex;gap:12px;width:max-content;animation:mq 34s linear infinite;will-change:transform}
+  .marquee-sec:hover .mq-track{animation-play-state:paused}
+  .chip{display:inline-flex;align-items:center;gap:9px;white-space:nowrap;padding:9px 18px;border:1px solid var(--line);border-radius:999px;font-size:13.5px;color:var(--t2);background:var(--elev)}
+  .chip i{width:6px;height:6px;border-radius:50%;background:var(--acc);display:inline-block;flex:none}
+  @keyframes mq{to{transform:translateX(-50%)}}
+
   @media (max-width:760px){
     .case .card{grid-template-columns:1fr}
 
@@ -359,6 +376,15 @@
   </div>
 </section>
 
+<section class="marquee-sec">
+  <div class="marquee">
+    <div class="mq-track">
+      <span class="chip"><i></i>2X client base in 6 months</span><span class="chip"><i></i>89% lead conversion</span><span class="chip"><i></i>45 hours/month saved</span><span class="chip"><i></i>$140k saved in labor and errors</span><span class="chip"><i></i>81% of orders automated</span><span class="chip"><i></i>300% traffic growth</span><span class="chip"><i></i>40% faster delivery</span><span class="chip"><i></i>14 clients onboarded in 30 days</span><span class="chip"><i></i>100% on-time delivery</span><span class="chip"><i></i>9.7/10 client satisfaction</span><span class="chip"><i></i>120+ client queries handled by AI</span><span class="chip"><i></i>2.2x faster project starts</span>
+      <span class="chip"><i></i>2X client base in 6 months</span><span class="chip"><i></i>89% lead conversion</span><span class="chip"><i></i>45 hours/month saved</span><span class="chip"><i></i>$140k saved in labor and errors</span><span class="chip"><i></i>81% of orders automated</span><span class="chip"><i></i>300% traffic growth</span><span class="chip"><i></i>40% faster delivery</span><span class="chip"><i></i>14 clients onboarded in 30 days</span><span class="chip"><i></i>100% on-time delivery</span><span class="chip"><i></i>9.7/10 client satisfaction</span><span class="chip"><i></i>120+ client queries handled by AI</span><span class="chip"><i></i>2.2x faster project starts</span>
+    </div>
+  </div>
+</section>
+
 <section>
   <div class="kicker">The offers</div>
   <h2>Where you can plug in</h2>
@@ -418,14 +444,14 @@
   window.addEventListener('resize',paintProgress,{passive:true});
   paintProgress();
 
-  function revealAll(){document.querySelectorAll('header,h2,.lead,blockquote,.honesty,.card,.offer,.src').forEach(function(el){el.classList.add('in');});}
+  function revealAll(){document.querySelectorAll('header,h2,.lead,.kicker,blockquote,.honesty,.card,.offer,.src').forEach(function(el){el.classList.add('in');});}
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(entries){
       entries.forEach(function(en){
         if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
       });
     },{threshold:0.1,rootMargin:'0px 0px -36px 0px'});
-    document.querySelectorAll('header,h2,.lead,blockquote,.honesty,.card,.offer,.src').forEach(function(el){io.observe(el);});
+    document.querySelectorAll('header,h2,.lead,.kicker,blockquote,.honesty,.card,.offer,.src').forEach(function(el){io.observe(el);});
   } else { revealAll(); }
 
   var nums=[].slice.call(document.querySelectorAll('.num,.stat .n')).filter(function(el){return /\d/.test(el.textContent);});
@@ -455,6 +481,36 @@
     },{threshold:0.4});
     nums.forEach(function(n){nio.observe(n);});
   } else { nums.forEach(animateNum); }
+
+  (function(){
+    var h1=document.querySelector('h1');
+    if(!h1)return;
+    var idx=0;
+    function walk(node){
+      Array.prototype.slice.call(node.childNodes).forEach(function(ch){
+        if(ch.nodeType===3){
+          var words=ch.textContent.split(/(\s+)/);
+          var frag=document.createDocumentFragment();
+          words.forEach(function(w){
+            if(!w)return;
+            if(/^\s+$/.test(w)){frag.appendChild(document.createTextNode(w));return;}
+            var s=document.createElement('span');s.className='word';s.style.transitionDelay=(idx*0.035+0.1)+'s';s.textContent=w;frag.appendChild(s);idx++;
+          });
+          node.replaceChild(frag,ch);
+        } else if(ch.nodeType===1 && ch.tagName!=='BR'){
+          walk(ch);
+        }
+      });
+    }
+    walk(h1);
+    function go(){h1.classList.add('go');}
+    if('IntersectionObserver' in window){
+      var hio=new IntersectionObserver(function(en){
+        en.forEach(function(e){if(e.isIntersecting){go();hio.unobserve(h1);}});
+      },{threshold:0.2});
+      hio.observe(h1);
+    } else { go(); }
+  })();
 })();
 </script>
 </body>
