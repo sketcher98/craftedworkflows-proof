@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Proof — CraftedWorkflows</title>
-<meta name="description" content="The receipts behind CraftedWorkflows: a verified case study, a live product sales record, and an engaged email audience. Every number on this page is traceable.">
-<meta property="og:title" content="Proof — CraftedWorkflows">
-<meta property="og:description" content="Verified case study + receipts. Every number traceable. Systems that run — receipts included.">
+<title>Proof: CraftedWorkflows</title>
+<meta name="description" content="The receipts behind CraftedWorkflows: eight client case studies, a delivered automation record, and an engaged email audience. Every number on this page is traceable to a public source.">
+<meta property="og:title" content="Proof: CraftedWorkflows">
+<meta property="og:description" content="Eight client case studies, traceable numbers. Systems that run, receipts included.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,21 +39,21 @@
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{background:var(--bg);color:var(--t2);font-family:"DM Sans",system-ui,-apple-system,sans-serif;font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
   a{color:var(--t1);text-decoration:none}
 
   /* Header */
   header{padding:64px 0 40px}
   .pill{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);border:1px solid var(--line);padding:7px 16px;border-radius:999px;margin-bottom:24px}
   .pill .dot{width:7px;height:7px;border-radius:50%;background:var(--acc)}
-  h1{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.03em;color:var(--t1);max-width:720px;text-wrap:balance}
+  h1{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.03em;color:var(--t1);max-width:760px;text-wrap:balance}
   h1 em{font-style:normal;color:var(--acc)}
-  .sub{margin-top:20px;max-width:640px;font-size:clamp(15.5px,2vw,18px);color:var(--t3)}
+  .sub{margin-top:20px;max-width:680px;font-size:clamp(15.5px,2vw,18px);color:var(--t3)}
 
   /* Section plumbing */
   section{padding:56px 0;border-top:1px solid var(--line)}
   h2{font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:clamp(24px,3.2vw,32px);letter-spacing:-.02em;color:var(--t1);margin-bottom:8px;text-wrap:balance}
-  .lead{color:var(--t3);max-width:640px;margin-bottom:32px;font-size:15.5px}
+  .lead{color:var(--t3);max-width:680px;margin-bottom:32px;font-size:15.5px}
   .kicker{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--t3);margin-bottom:12px}
 
   /* Cards */
@@ -81,10 +81,22 @@
   blockquote footer{color:var(--t3);font-size:14px;margin-top:10px}
   blockquote footer b{color:var(--t1);font-weight:600}
 
+  /* Case study row */
+  .case{display:grid;grid-template-columns:1fr;gap:16px;margin-top:8px}
+  .case .card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:start}
+  .case .case-body h3{font-family:"Space Grotesk",sans-serif;font-weight:600;color:var(--t1);font-size:18px;margin-bottom:6px}
+  .case .case-body .tag{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:10px;display:block}
+  .case .case-body p{font-size:14.5px;color:var(--t3)}
+  .case .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+  .case .stat{border-left:2px solid var(--line);padding-left:12px}
+  .case .stat .n{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:22px;color:var(--t1);line-height:1.15}
+  .case .stat .n.acc{color:var(--acc)}
+  .case .stat .d{font-size:12.5px;color:var(--t3);margin-top:3px}
+
   /* Honesty strip */
   .honesty{background:var(--elev);border:1px solid var(--line);border-left:3px solid var(--warn);border-radius:12px;padding:24px;margin-top:32px}
   .honesty h3{font-family:"Space Grotesk",sans-serif;font-weight:600;color:var(--t1);font-size:16px;margin-bottom:8px}
-  .honesty p{font-size:14.5px;color:var(--t3);max-width:680px}
+  .honesty p{font-size:14.5px;color:var(--t3);max-width:720px}
 
   /* Source marks */
   .src{display:inline-block;margin-top:12px;font-size:12.5px;color:var(--t3);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
@@ -108,26 +120,30 @@
   .btn-primary:hover{background:var(--acc-hover);transform:translateY(-2px)}
   .btn-ghost{border:1px solid var(--line);color:var(--t1)}
   .btn-ghost:hover{border-color:var(--t3);transform:translateY(-2px)}
-  .cta-note{font-size:13px;color:var(--t3);max-width:360px}
+  .cta-note{font-size:13px;color:var(--t3);max-width:380px}
 
   footer{padding:48px 0 72px;border-top:1px solid var(--line);text-align:center;color:var(--t3);font-size:13.5px}
   footer .links{margin-bottom:12px}
   footer .links a{color:var(--t2);margin:0 10px}
   footer .links a:hover{color:var(--t1)}
-  footer .fine{max-width:600px;margin:0 auto;font-size:12.5px;line-height:1.7}
+  footer .fine{max-width:620px;margin:0 auto;font-size:12.5px;line-height:1.7}
+
+  @media (max-width:760px){
+    .case .card{grid-template-columns:1fr}
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
 
 <header>
-  <span class="pill"><span class="dot"></span>Proof &middot; Verified 2026-11-20</span>
+  <span class="pill"><span class="dot"></span>Proof</span>
   <h1>Systems that run.<br><em>Receipts included.</em></h1>
-  <p class="sub">CraftedWorkflows installs the operational backbone for agencies and service businesses. This page is the evidence behind that claim — every number traceable to a public source or a live account audit.</p>
+  <p class="sub">CraftedWorkflows installs the operational backbone for agencies and service businesses. This page is the evidence behind that claim. Every number is traceable to a public case study or a verified account audit.</p>
 </header>
 
 <section>
-  <div class="kicker">Case study</div>
+  <div class="kicker">Feature case study</div>
   <h2>An agency doubled its client base on a lead system that never forgets</h2>
   <p class="lead">The strongest proof we have is a live one: Vivid Digital, a marketing agency losing leads to manual follow-up.</p>
 
@@ -135,52 +151,162 @@
     <table class="ba">
       <thead><tr><th>Metric</th><th>Before</th><th>After</th></tr></thead>
       <tbody>
-        <tr><td class="metric">Client base</td><td class="before">12 retainer clients</td><td class="after">24 retainer clients — <span class="up">2X in 6 months</span></td></tr>
+        <tr><td class="metric">Client base</td><td class="before">12 retainer clients</td><td class="after">24 retainer clients, <span class="up">2X in 6 months</span></td></tr>
         <tr><td class="metric">Lead conversion</td><td class="before">42%</td><td class="after">89% <span class="up">(client-reported, qualified pipeline)</span></td></tr>
         <tr><td class="metric">High-intent leads lost</td><td class="before">~37%</td><td class="after">0</td></tr>
         <tr><td class="metric">Revenue leak stopped</td><td class="before">~$220k/year to unprioritized leads</td><td class="after">Stopped</td></tr>
         <tr><td class="metric">Lead qualification speed</td><td class="before">Manual</td><td class="after">80% faster</td></tr>
-        <tr><td class="metric">Projected revenue impact</td><td class="before">—</td><td class="after">+$550k/year (projected)</td></tr>
+        <tr><td class="metric">Projected revenue impact</td><td class="before">n/a</td><td class="after">+$550k/year (projected)</td></tr>
       </tbody>
     </table>
-    <span class="src">Source: <b>craftedworkflows.com — "Our Recent Work" §7</b> &middot; Case file: Vivid Digital</span>
+    <span class="src">Source: <b>craftedworkflows.com, "Our Recent Work" section 7</b></span>
   </div>
 
   <blockquote>
-    "We were the classic agency — great at delivering results, terrible at managing our own backend. CraftedWorkflows turned that around. Now our pipeline is always full, and we know exactly who to reach out to and when. This newfound clarity and efficiency have allowed us to double our client base in 6 months."
-    <footer>— <b>Ethan, Founder, Vivid Digital</b></footer>
+    "We were the classic agency. Great at delivering results, terrible at managing our own backend. CraftedWorkflows turned that around. Now our pipeline is always full, and we know exactly who to reach out to and when. This newfound clarity and efficiency have allowed us to double our client base in 6 months."
+    <footer>Ethan, Founder, Vivid Digital</footer>
   </blockquote>
+</section>
+
+<section>
+  <div class="kicker">More client receipts</div>
+  <h2>Seven more operations we rebuilt</h2>
+  <p class="lead">Agencies, consultancies, and service businesses. Every number below comes from the public case studies on craftedworkflows.com.</p>
+
+  <div class="case">
+
+    <div class="card">
+      <div class="case-body">
+        <span class="tag">Offboarding</span>
+        <h3>RemoteFirst</h3>
+        <p>A chaotic, multi-tool offboarding process became one click, with full compliance and no lost steps.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="n">45</div><div class="d">hours/month saved offboarding</div></div>
+        <div class="stat"><div class="n acc">1-click</div><div class="d">offboarding, from 17 manual steps</div></div>
+        <div class="stat"><div class="n">100%</div><div class="d">compliance, GDPR/CCPA</div></div>
+        <div class="stat"><div class="n">+22%</div><div class="d">client retention via graceful exits</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="case-body">
+        <span class="tag">Design agency</span>
+        <h3>Lumina</h3>
+        <p>Feedback loops and file handoffs were eating billable hours. An AI-assisted pipeline organized the whole flow.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="n">40%</div><div class="d">faster delivery, 22 to 13 days</div></div>
+        <div class="stat"><div class="n">92%</div><div class="d">client retention, from 68%</div></div>
+        <div class="stat"><div class="n">+$44k</div><div class="d">new MRR from expanded capacity</div></div>
+        <div class="stat"><div class="n">120+</div><div class="d">client queries handled by the AI bot</div></div>
+        <div class="stat"><div class="n">17</div><div class="d">hours/week saved per designer</div></div>
+        <div class="stat"><div class="n">+$19k</div><div class="d">month in high-ticket retainers added</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="case-body">
+        <span class="tag">Onboarding</span>
+        <h3>Nordic UX Agency</h3>
+        <p>Contract routing and asset collection were delaying every kickoff. A branded client portal made onboarding self-serve.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="n">14</div><div class="d">clients onboarded in 30 days, 0 manual follow-ups</div></div>
+        <div class="stat"><div class="n">2.2x</div><div class="d">faster project starts, 21 to 9 days</div></div>
+        <div class="stat"><div class="n">80%</div><div class="d">5-star onboarding reviews</div></div>
+        <div class="stat"><div class="n">-72%</div><div class="d">reduction in onboarding time</div></div>
+        <div class="stat"><div class="n">3</div><div class="d">inbound requests to license the workflow</div></div>
+        <div class="stat"><div class="n">0</div><div class="d">errors in asset compliance</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="case-body">
+        <span class="tag">Consulting</span>
+        <h3>Marcus Bailey Coaching</h3>
+        <p>A maxed-out 1:1 coaching practice got booking, payments, onboarding, and follow-up off the founder's plate.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="n">$100k</div><div class="d">revenue milestone in 6 months</div></div>
+        <div class="stat"><div class="n">-60%</div><div class="d">work hours, 55 to 22/week</div></div>
+        <div class="stat"><div class="n">28%</div><div class="d">referral rate from automated rewards</div></div>
+        <div class="stat"><div class="n">0%</div><div class="d">onboarding drop-off</div></div>
+        <div class="stat"><div class="n">+52%</div><div class="d">client response rate</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="case-body">
+        <span class="tag">Wholesale</span>
+        <h3>Nordic Timber Collective</h3>
+        <p>A furniture maker's manual order pipeline became a self-serve ordering engine for high-end hospitality clients.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="n">81%</div><div class="d">of orders fully automated</div></div>
+        <div class="stat"><div class="n">$140k</div><div class="d">saved in labor and error costs</div></div>
+        <div class="stat"><div class="n">63%</div><div class="d">faster production, 14 to 5.2 days</div></div>
+        <div class="stat"><div class="n">3</div><div class="d">new luxury hotel accounts in 45 days</div></div>
+        <div class="stat"><div class="n">9.7/10</div><div class="d">client satisfaction, from 6.4</div></div>
+        <div class="stat"><div class="n">20+</div><div class="d">pieces/month from one wholesale client</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="case-body">
+        <span class="tag">Content engine</span>
+        <h3>TokiTech</h3>
+        <p>Trend research took four days per article. An AI engine now spots rising topics before the market does.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="n">2X</div><div class="d">organic traffic, 12k to 24k monthly visitors</div></div>
+        <div class="stat"><div class="n">70%</div><div class="d">faster content production, 18 to 3 days</div></div>
+        <div class="stat"><div class="n">-80%</div><div class="d">research time</div></div>
+        <div class="stat"><div class="n">3</div><div class="d">viral trends predicted before competitors</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="case-body">
+        <span class="tag">Content studio</span>
+        <h3>Visionary Content Studio</h3>
+        <p>A content repurposing bottleneck became an AI-first production line across six platforms.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="n">300%</div><div class="d">traffic growth, 12k to 48k monthly visitors</div></div>
+        <div class="stat"><div class="n">90%</div><div class="d">faster revisions, 14 days to 1.4 days</div></div>
+        <div class="stat"><div class="n">100%</div><div class="d">on-time delivery</div></div>
+        <div class="stat"><div class="n">4</div><div class="d">client referrals in the first month</div></div>
+        <div class="stat"><div class="n">+60%</div><div class="d">repurposed content output</div></div>
+      </div>
+    </div>
+
+  </div>
 </section>
 
 <section>
   <div class="kicker">The record</div>
   <h2>What the business itself can show</h2>
-  <p class="lead">The founder operates a real product store and a real email audience. These are the live numbers.</p>
+  <p class="lead">A delivered automation record and a real, opted-in email audience.</p>
 
   <div class="grid">
     <div class="card">
       <div class="num">140+</div>
       <div class="lbl">Automation projects delivered</div>
-      <p>Across agencies, consultancies and service businesses — Notion, Make, AI automation, CRM, workflow architecture.</p>
-      <span class="src">Source: <b>craftedworkflows.com — "Why CraftedWorkflows Exists"</b></span>
+      <p>Across agencies, consultancies, and service businesses. Notion, Make, AI automation, CRM, workflow architecture.</p>
+      <span class="src">Source: <b>craftedworkflows.com, "Why CraftedWorkflows Exists"</b></span>
     </div>
     <div class="card">
-      <div class="num acc">$841.46</div>
-      <div class="lbl">Lifetime revenue on the store</div>
-      <p>2,005 all-time sales on Gumroad, the large majority free resource downloads. The store has paid products and a real buying history.</p>
-      <span class="src">Source: <b>Gumroad dashboard — live audit 2026-11-20</b></span>
-    </div>
-    <div class="card">
-      <div class="num">2,700+</div>
+      <div class="num acc">2,700+</div>
       <div class="lbl">Subscriber email list</div>
-      <p>Opted-in buyers and subscribers. Past broadcast blasts reached 2,719–2,998 recipients with a 27–51% open rate.</p>
-      <span class="src">Source: <b>Gumroad audience — verified 2026-11-20</b></span>
+      <p>Opted-in buyers and subscribers. Past broadcast blasts reached 2,719 to 2,998 recipients with a 27% to 51% open rate.</p>
+      <span class="src">Source: <b>Gumroad audience, verified audit</b></span>
     </div>
   </div>
 
   <div class="honesty">
-    <h3>What we deliberately do not claim</h3>
-    <p>We never guarantee revenue or close-rate outcomes. The Vivid Digital conversion figure is a client-reported result of a qualified-pipeline system. The product store's revenue is modest and mostly from free downloads — we show it because it is real, not because it is huge. If a number can't be traced, it doesn't appear on this page.</p>
+    <h3>What we guarantee, and what we do not</h3>
+    <p>We never guarantee revenue or close-rate outcomes, and no number on this page is invented. Every figure traces to a public case study on craftedworkflows.com or a verified account audit. What we do guarantee is delivery, written into every offer: Jumpstart delivers a measurable workflow that cuts manual workload within 30 days, or the second engagement is free. Revenue delivers conversion infrastructure measurably 2X stronger within 60 days, or we keep optimizing at no additional cost. Ops demonstrates measurable operational leverage within 90 days, or we keep working at no additional cost. Those are the terms, in writing, on every offer.</p>
   </div>
 </section>
 
@@ -194,26 +320,26 @@
       <h3>System Jumpstart</h3>
       <div class="for">For founders buried in repetitive admin</div>
       <div class="price">$1,497 <small>one-time</small></div>
-      <p class="outcome">Immediate reduction in operational drag: lead management, social scheduling, project tracking.</p>
+      <p class="outcome">Immediate reduction in operational drag: lead management, social scheduling, project tracking. A measurable workflow within 30 days, or your second engagement is free.</p>
     </div>
     <div class="offer pop">
       <span class="badge">Most popular</span>
       <h3>Install Self-Running Revenue</h3>
-      <div class="for">For growing agencies &amp; small teams</div>
+      <div class="for">For growing agencies and small teams</div>
       <div class="price">$3,497 <small>one-time</small></div>
-      <p class="outcome">Leads nurtured, qualified and booked without constant oversight.</p>
+      <p class="outcome">Leads nurtured, qualified, and booked without constant oversight. Conversion infrastructure measurably 2X stronger in 60 days, or we keep optimizing free.</p>
     </div>
     <div class="offer">
       <h3>Remove Founder from Daily Operations</h3>
       <div class="for">For operators scaling toward $100k+/month</div>
       <div class="price">$4,997 <small>/month (3-month minimum)</small></div>
-      <p class="outcome">The business runs on systems — not supervision.</p>
+      <p class="outcome">The business runs on systems, not supervision. Measurable operational leverage in 90 days, or we keep working free.</p>
     </div>
   </div>
 
   <div class="cta-row">
     <a class="btn btn-primary" href="https://tally.so/r/mD5E55">Diagnose my operational bottlenecks</a>
-    <span class="cta-note">30-minute founder-led audit. No pitch, no obligation. Most founders surface 3–7 hidden bottlenecks.</span>
+    <span class="cta-note">15 to 45 minute founder-led audit. No pitch, no obligation. Most founders surface 3 to 7 hidden bottlenecks.</span>
   </div>
 </section>
 
@@ -224,7 +350,7 @@
     <a href="https://www.linkedin.com/in/preciousnwosudesigns">LinkedIn</a>
     <a href="mailto:craftedworkflows@gmail.com">Email</a>
   </div>
-  <p>Precious Nwosu &middot; Founder, CraftedWorkflows</p>
+  <p>Precious Nwosu, Founder, CraftedWorkflows</p>
   <p class="fine">This page is a verification asset. Every figure above carries its source. Nothing on this page constitutes a revenue guarantee. Payments handled by Gumroad.</p>
 </footer>
 
