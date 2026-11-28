@@ -130,6 +130,17 @@
 
   @media (max-width:760px){
     .case .card{grid-template-columns:1fr}
+
+    /* Before/after table -> stacked metric cards on mobile */
+    .ba thead{display:none}
+    .ba,.ba tbody,.ba tr,.ba td{display:block;width:100%}
+    .ba tr{padding:14px 0;border-bottom:1px solid var(--line)}
+    .ba tr:last-child{border-bottom:none}
+    .ba td{border-bottom:none;padding:4px 0}
+    .ba td.metric{font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--t3);margin-bottom:6px;width:auto}
+    .ba td.before::before{content:"Before";display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--t3);min-width:68px}
+    .ba td.after::before{content:"After";display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--good);min-width:68px}
+    .ba td.before,.ba td.after{font-size:15px}
   }
 </style>
 </head>
